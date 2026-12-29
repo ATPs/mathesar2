@@ -1,0 +1,5 @@
+{
+  "name": "Mathesar",
+  "description": "An intuitive spreadsheet-like interface for viewing, editing, relating, and exploring PostgreSQL-style relational databases and forms.",
+  "requestFramePermissions": []
+}

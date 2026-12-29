@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+:root {
+  --ms-bg-base: #f7f5f2;
+  --ms-bg-surface: #ffffff;
+  --ms-bg-header: #f3f1ee;
+  --ms-bg-subtle: #edeae5;
+  --ms-bg-hover: #f0ede8;
+  --ms-bg-selected: #dbeafe;
+  --ms-bg-selected-header: #d6e7f5;
+  --ms-border: #dfdbd4;
+  --ms-border-strong: #c9c3b8;
+  --ms-fg: #1d1c1a;
+  --ms-fg-muted: #5c5852;
+  --ms-fg-subtle: #837e76;
+  --ms-primary: #4e6c34;
+  --ms-primary-hover: #3f5829;
+  --ms-accent-database: #8e5cb5;
+  --ms-accent-schema: #cf563c;
+  --ms-accent-table: #e28426;
+  --ms-accent-exploration: #5380b6;
+  --ms-accent-form: #2f9e8f;
+  --ms-accent-fk-bg: #f1d9f6;
+  --ms-accent-fk-fg: #592563;
+  --ms-accent-fk-border: #dfaee9;
+  --ms-danger: #c43b31;
+}
+
+.dark {
+  --ms-bg-base: #1b1a18;
+  --ms-bg-surface: #252421;
+  --ms-bg-header: #2d2b27;
+  --ms-bg-subtle: #33302c;
+  --ms-bg-hover: #383530;
+  --ms-bg-selected: #1e3a5f;
+  --ms-bg-selected-header: #254369;
+  --ms-border: #3d3a34;
+  --ms-border-strong: #524d45;
+  --ms-fg: #f3f0ea;
+  --ms-fg-muted: #bcb6ac;
+  --ms-fg-subtle: #8f8980;
+  --ms-primary: #5e823f;
+  --ms-primary-hover: #6e984a;
+  --ms-accent-fk-bg: #4a2854;
+  --ms-accent-fk-fg: #f0cbf8;
+  --ms-accent-fk-border: #724080;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background-color: var(--ms-bg-base);
+  color: var(--ms-fg);
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.011em;
+}
+
+.ms-banner-home {
+  background: linear-gradient(90deg, #ece3ef 0%, #f7f0ec 50%, #f2e5ed 100%);
+  border-bottom: 1px solid var(--ms-border);
+}
+
+.dark .ms-banner-home {
+  background: linear-gradient(90deg, #2d2433 0%, #262224 50%, #2f232c 100%);
+}
+
+.ms-banner-database {
+  background: linear-gradient(90deg, #e7ddef 0%, #f4eff7 45%, #ebe4f1 100%);
+  border-bottom: 1px solid var(--ms-border);
+}
+
+.dark .ms-banner-database {
+  background: linear-gradient(90deg, #2b2135 0%, #24212a 55%, #2b2133 100%);
+}
+
+.ms-banner-schema {
+  background: linear-gradient(90deg, #f3dfd9 0%, #f8f1ee 50%, #f0ddd8 100%);
+  border-bottom: 1px solid var(--ms-border);
+}
+
+.dark .ms-banner-schema {
+  background: linear-gradient(90deg, #35231f 0%, #292220 55%, #34231e 100%);
+}
